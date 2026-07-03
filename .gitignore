@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Local application data and generated assets
+data/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.code-workspace
+
+# Logs and temporary files
+*.log
+*.tmp
+loadtest.txt
